@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "root": "firefox_root",
+  "author": "Macro Deck",
+  "version": "2.0",
+  "description": "Firefox navigation, tabs, search and zoom",
+  "applications": [
+    {
+      "match_desktop": "(?i)^(org\\.mozilla\\.)?firefox\\.desktop$"
+    },
+    {
+      "match_app": "^(firefox|org\\.mozilla\\.firefox)$"
+    }
+  ],
+  "dependencies": [
+    "Firefox",
+    "Macro Deck with profile import support"
+  ],
+  "compatibility": {
+    "config": 1
+  },
+  "icon": "web-browser-symbolic",
+  "toolbar": [
+    {
+      "id": "bar_tab",
+      "label": "New tab",
+      "icon": "tab-new-symbolic",
+      "action": {
+        "type": "shortcut",
+        "combo": "Ctrl+T"
+      }
+    },
+    {
+      "id": "bar_prev",
+      "label": "Previous tab",
+      "icon": "go-previous-symbolic",
+      "action": {
+        "type": "shortcut",
+        "combo": "Ctrl+Shift+Tab"
+      }
+    },
+    {
+      "id": "bar_next",
+      "label": "Cycle tabs",
+      "icon": "go-next-symbolic",
+      "action": {
+        "type": "shortcut",
+        "combo": "Ctrl+Tab"
+      }
+    },
+    {
+      "id": "bar_close",
+      "label": "Close tab",
+      "icon": "window-close-symbolic",
+      "action": {
+        "type": "shortcut",
+        "combo": "Ctrl+W"
+      }
+    },
+    {
+      "id": "bar_restore",
+      "label": "Reopen tab",
+      "icon": "edit-undo-symbolic",
+      "action": {
+        "type": "shortcut",
+        "combo": "Ctrl+Shift+T"
+      }
+    }
+  ]
+}

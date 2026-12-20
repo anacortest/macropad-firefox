@@ -1,0 +1,214 @@
+{
+  "panels": {
+    "firefox_root": {
+      "title": "Firefox",
+      "buttons": [
+        {
+          "id": "ff_tabs",
+          "label": "Tabs",
+          "action": {
+            "type": "stack_op",
+            "op": "push",
+            "panel": "firefox_tabs"
+          },
+          "icon": "view-list-symbolic"
+        },
+        {
+          "id": "ff_back",
+          "label": "Go back",
+          "icon": "go-previous-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Alt+Left"
+          }
+        },
+        {
+          "id": "ff_forward",
+          "label": "Go forward",
+          "icon": "go-next-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Alt+Right"
+          }
+        },
+        {
+          "id": "ff_reload",
+          "label": "Reload",
+          "icon": "view-refresh-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+R"
+          }
+        },
+        {
+          "id": "ff_address",
+          "label": "Address bar",
+          "icon": "edit-select-all-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+L"
+          }
+        },
+        {
+          "id": "ff_find",
+          "label": "Find on page",
+          "icon": "edit-find-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+F"
+          }
+        },
+        {
+          "id": "ff_zoom_out",
+          "label": "Zoom out",
+          "icon": "zoom-out-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+-"
+          }
+        },
+        {
+          "id": "ff_zoom_reset",
+          "label": "Reset zoom",
+          "icon": "zoom-original-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+0"
+          }
+        },
+        {
+          "id": "ff_zoom_in",
+          "label": "Zoom in",
+          "icon": "zoom-in-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+="
+          }
+        },
+        {
+          "id": "ff_bookmark",
+          "label": "Bookmark page",
+          "icon": "starred-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+D"
+          }
+        },
+        {
+          "id": "ff_history",
+          "label": "History",
+          "icon": "document-open-recent-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+H"
+          }
+        },
+        {
+          "id": "ff_downloads",
+          "label": "Downloads",
+          "icon": "folder-download-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Shift+Y"
+          }
+        },
+        {
+          "id": "ff_private",
+          "label": "Private window",
+          "icon": "changes-prevent-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Shift+P"
+          }
+        },
+        {
+          "id": "ff_fullscreen",
+          "label": "Full screen",
+          "icon": "view-fullscreen-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "F11"
+          }
+        },
+        {
+          "id": "ff_reader",
+          "label": "Reader view",
+          "icon": "accessories-text-editor-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Alt+R"
+          }
+        }
+      ]
+    },
+    "firefox_tabs": {
+      "title": "Tabs",
+      "buttons": [
+        {
+          "id": "tab_new",
+          "label": "New tab",
+          "icon": "tab-new-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+T"
+          }
+        },
+        {
+          "id": "tab_prev",
+          "label": "Previous tab",
+          "icon": "go-previous-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Shift+Tab"
+          }
+        },
+        {
+          "id": "tab_next",
+          "label": "Cycle tabs",
+          "icon": "go-next-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Tab"
+          }
+        },
+        {
+          "id": "tab_close",
+          "label": "Close tab",
+          "icon": "window-close-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+W"
+          }
+        },
+        {
+          "id": "tab_restore",
+          "label": "Reopen tab",
+          "icon": "edit-undo-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+Shift+T"
+          }
+        },
+        {
+          "id": "tab_window",
+          "label": "New window",
+          "icon": "window-new-symbolic",
+          "action": {
+            "type": "shortcut",
+            "combo": "Ctrl+N"
+          }
+        }
+      ]
+    }
+  },
+  "window_rules": [
+    {
+      "match_desktop": "(?i)^(org\\.mozilla\\.)?firefox\\.desktop$",
+      "root_panel": "firefox_root"
+    },
+    {
+      "match_app": "^(firefox|org\\.mozilla\\.firefox)$",
+      "root_panel": "firefox_root"
+    }
+  ]
+}
