@@ -24,3 +24,7 @@ Ctrl+T opens a tab. Ctrl+Tab and Ctrl+Shift+Tab cycle tabs. Ctrl+W closes the cu
 ## Development
 
 Edit manifest.json for the toolbar and application identifiers, and profile.json for panels and matching rules. Keep the two sets of identifiers in sync. Run `python3 test.py` with macro-deckd and macro-deckctl on PATH. The test uses an isolated mock daemon and does not change your desktop configuration.
+
+## License
+
+This profile and its build and test scripts can be redistributed and modified under the [GNU General Public License](LICENSE), version 3 or any later version (`GPL-3.0-or-later`).
