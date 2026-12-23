@@ -1,5 +1,7 @@
 # Firefox profile for Macro Deck
 
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-003087?logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=B9X7MVK25XRS6)
+
 This optional profile adds Firefox navigation, tabs, search, downloads, history, bookmarks, Reader View, private browsing and page zoom. It includes five persistent tab shortcuts and a Tabs submenu. It uses keyboard shortcuts only.
 
 ## Install
